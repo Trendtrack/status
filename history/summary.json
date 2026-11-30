@@ -11,9 +11,9 @@
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
     "time": 276,
-    "timeDay": 233,
+    "timeDay": 254,
     "timeWeek": 272,
-    "timeMonth": 274,
+    "timeMonth": 272,
     "timeYear": 276,
     "dailyMinutesDown": {
       "2026-11-04": 5
@@ -31,8 +31,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 300,
-    "timeDay": 287,
-    "timeWeek": 335,
+    "timeDay": 302,
+    "timeWeek": 351,
     "timeMonth": 305,
     "timeYear": 300,
     "dailyMinutesDown": {
@@ -45,16 +45,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.trendtrack.io.ico",
     "slug": "sign-in",
     "status": "up",
-    "uptime": "99.97%",
+    "uptime": "99.98%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.97%",
-    "uptimeYear": "99.97%",
-    "time": 1691,
-    "timeDay": 785,
+    "uptimeYear": "99.98%",
+    "time": 1664,
+    "timeDay": 575,
     "timeWeek": 542,
-    "timeMonth": 1773,
-    "timeYear": 1691,
+    "timeMonth": 1780,
+    "timeYear": 1664,
     "dailyMinutesDown": {
       "2026-11-03": 13
     }
@@ -70,11 +70,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 489,
-    "timeDay": 569,
-    "timeWeek": 495,
-    "timeMonth": 498,
-    "timeYear": 489,
+    "time": 486,
+    "timeDay": 388,
+    "timeWeek": 485,
+    "timeMonth": 493,
+    "timeYear": 486,
     "dailyMinutesDown": {}
   },
   {
@@ -88,11 +88,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 551,
-    "timeDay": 495,
-    "timeWeek": 448,
-    "timeMonth": 559,
-    "timeYear": 551,
+    "time": 546,
+    "timeDay": 367,
+    "timeWeek": 442,
+    "timeMonth": 459,
+    "timeYear": 546,
     "dailyMinutesDown": {
       "2026-10-29": 2
     }
@@ -108,11 +108,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 122,
-    "timeDay": 87,
-    "timeWeek": 121,
-    "timeMonth": 122,
-    "timeYear": 122,
+    "time": 121,
+    "timeDay": 70,
+    "timeWeek": 123,
+    "timeMonth": 119,
+    "timeYear": 121,
     "dailyMinutesDown": {}
   }
 ]
