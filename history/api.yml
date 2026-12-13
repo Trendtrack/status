@@ -1,7 +1,7 @@
 url: https://app-api.trendtrack.io/api/v1/health/ready
 status: up
 code: 200
-responseTime: 259
-lastUpdated: 2026-12-12T23:08:25.202Z
+responseTime: 268
+lastUpdated: 2026-12-13T23:08:43.600Z
 startTime: 2026-10-26T17:20:09.236Z
 generator: Upptime <https://github.com/upptime/upptime>
