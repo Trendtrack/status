@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 268,
-    "timeDay": 246,
-    "timeWeek": 253,
-    "timeMonth": 260,
-    "timeYear": 268,
+    "time": 271,
+    "timeDay": 422,
+    "timeWeek": 276,
+    "timeMonth": 265,
+    "timeYear": 271,
     "dailyMinutesDown": {
       "2026-11-04": 5
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 293,
+    "time": 294,
     "timeDay": 354,
-    "timeWeek": 296,
-    "timeMonth": 295,
-    "timeYear": 293,
+    "timeWeek": 307,
+    "timeMonth": 301,
+    "timeYear": 294,
     "dailyMinutesDown": {
       "2026-10-27": 5
     }
@@ -45,16 +45,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.trendtrack.io.ico",
     "slug": "sign-in",
     "status": "up",
-    "uptime": "99.98%",
+    "uptime": "99.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.98%",
-    "time": 1240,
-    "timeDay": 677,
-    "timeWeek": 424,
-    "timeMonth": 478,
-    "timeYear": 1240,
+    "uptimeYear": "99.99%",
+    "time": 1229,
+    "timeDay": 530,
+    "timeWeek": 464,
+    "timeMonth": 476,
+    "timeYear": 1229,
     "dailyMinutesDown": {
       "2026-11-03": 13
     }
@@ -70,11 +70,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 495,
-    "timeDay": 486,
-    "timeWeek": 478,
-    "timeMonth": 501,
-    "timeYear": 495,
+    "time": 494,
+    "timeDay": 474,
+    "timeWeek": 464,
+    "timeMonth": 502,
+    "timeYear": 494,
     "dailyMinutesDown": {}
   },
   {
@@ -88,11 +88,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 500,
-    "timeDay": 466,
-    "timeWeek": 420,
-    "timeMonth": 426,
-    "timeYear": 500,
+    "time": 498,
+    "timeDay": 367,
+    "timeWeek": 391,
+    "timeMonth": 424,
+    "timeYear": 498,
     "dailyMinutesDown": {
       "2026-10-29": 2
     }
@@ -109,9 +109,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 122,
-    "timeDay": 157,
-    "timeWeek": 124,
-    "timeMonth": 121,
+    "timeDay": 137,
+    "timeWeek": 130,
+    "timeMonth": 124,
     "timeYear": 122,
     "dailyMinutesDown": {}
   }
